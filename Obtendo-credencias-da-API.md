@@ -5,7 +5,7 @@ Para ter acesso a API do reddit:
 2. Digite a seguinte URL depois de logado em sua conta: https://www.reddit.com/prefs/apps 
 
 3. Crie uma aplicativo associada a sua conta Reddit.
-![passo 01](https://prnt.sc/1rfiv6y)
+![passo 01](https://github.com/WilliamDutra/reddit-wrapper/wiki/images/passo_01.png)
 
 3.1 Insira o **nome **e uma **URL **e depois clique no botão _**criar aplicativo**_
 ![passo 02](https://prnt.sc/1rfj4hw)
